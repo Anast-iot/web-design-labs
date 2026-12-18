@@ -1,0 +1,14 @@
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 40px;
+  background: var(--ink);
+  color: #c9c9c9;
+}
+.footer__brand { margin: 0; font-size: 1.2rem; font-weight: 600; color: var(--white); }
+.footer__list { display: flex; gap: 24px; }
+.footer__link:hover { color: var(--white); }
+.footer__copy { margin: 0; font-size: 0.9rem; }

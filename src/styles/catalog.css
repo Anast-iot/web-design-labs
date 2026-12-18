@@ -1,0 +1,13 @@
+.catalog { margin: 40px 0 64px; }
+
+.catalog__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.placeholder { margin: 64px 0; text-align: center; }
+
+.catalog__empty { text-align: center; color: var(--muted); margin: 48px 0; }

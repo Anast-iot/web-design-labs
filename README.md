@@ -1,2 +1,4 @@
-# web-design-labs
-Web design laboratory assignments
+# LampVault (React)
+
+    npm install
+    npm run dev
