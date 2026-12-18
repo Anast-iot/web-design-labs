@@ -1,0 +1,29 @@
+.item {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: center;
+  margin: 40px 0 64px;
+  padding: 32px;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.item__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 320px;
+  color: var(--copper);
+  border-radius: 8px;
+  background: radial-gradient(circle at 50% 40%, #fbe7b0 0%, #f3ead6 70%);
+}
+.item__image .lamp-icon { width: 200px; }
+.item__title { font-family: var(--font-head); font-size: 2.2rem; margin: 0 0 16px; }
+.item__row { margin: 0 0 8px; font-size: 1.1rem; font-weight: 300; }
+.item__row b { font-weight: 600; }
+.item__buttons { display: flex; gap: 12px; margin-top: 24px; }
+
+@media (max-width: 700px) {
+  .item { grid-template-columns: 1fr; }
+}
