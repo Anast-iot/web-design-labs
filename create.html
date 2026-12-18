@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Create lamp</title>
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+
+        <header class="topbar">
+            <div class="left-group">
+                <a href="index.html" class="logo">LampVault</a>
+                <nav class="nav">
+                    <a href="create.html" class="active">Create Lamp</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="form-page">
+        <h1>Create lamp</h1>
+
+        <form id="lampForm" data-mode="create" novalidate>
+
+            <label for="manufacturer">Manufacturer</label>
+            <input type="text" id="manufacturer" name="manufacturer"
+                placeholder="Text..."
+                required minlength="2" maxlength="30"
+                pattern="[A-Za-z0-9][A-Za-z0-9\- ]*"
+                data-error="Manufacturer: 2-30 characters, English letters, digits, spaces or hyphens only.">
+
+            <label for="power">Power (W)</label>
+            <input type="number" id="power" name="power"
+                required min="1" max="500" step="1"
+                data-error="Power: a whole number from 1 to 500 W.">
+
+            <label for="diodes">LED bulbs</label>
+            <input type="number" id="diodes" name="diodes"
+                required min="1" max="200" step="1"
+                data-error="LED bulbs: a whole number from 1 to 200.">
+
+            <label for="type">Lamp type</label>
+            <select id="type" name="type" required
+                    data-error="Lamp type: please choose one from the list.">
+            <option value="">Select type</option>
+            <option value="Table lamp">Table lamp</option>
+            <option value="Ceiling lamp">Ceiling lamp</option>
+            <option value="Wall lamp">Wall lamp</option>
+            <option value="Outdoor lamp">Outdoor lamp</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+        </main>
+
+        <!-- модальне вікно -->
+        <div class="modal-overlay" id="overlay">
+        <div class="modal" id="modal">
+            <h2 id="modalTitle"></h2>
+            <div id="modalText"></div>
+            <button id="modalClose">OK</button>
+        </div>
+        </div>
+
+        <script src="form.js"></script>
+    </body>
+</html>
