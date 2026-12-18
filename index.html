@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+    <head>
+        <meta charset="UTF-8">
+        <title>LampVault</title>
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+
+        <!-- шапка сайту -->
+        <header class="topbar">
+            <div class="left-group">
+                <a href="index.html" class="logo">LampVault</a>
+                <nav class="nav">
+                    <a href="create.html">Create Lamp</a>
+                </nav>
+            </div>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search by manufacturer...">
+                <button id="clearBtn">Clear</button>
+            </div>
+        </header>
+
+        <div class="layout">
+
+        <!-- бокова панель -->
+        <aside class="sidebar">
+            <h2>Management</h2>
+
+            <div class="sort-block">
+            <span>Sort by power</span>
+            <label class="switch">
+                <input type="checkbox" id="sortToggle">
+                <span class="slider"></span>
+            </label>
+            </div>
+
+            <hr>
+
+            <h3>Calculate total power</h3>
+            <button id="countBtn">Count</button>
+            <p id="totalResult"></p>
+        </aside>
+
+        <!-- список карток -->
+        <main class="cards" id="cardsContainer"></main>
+
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>
