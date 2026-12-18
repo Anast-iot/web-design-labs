@@ -1,0 +1,177 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>LAB1</title>
+        <link rel="stylesheet" href="styles/base.css">
+        <link rel="stylesheet" href="styles/header.css">
+        <link rel="stylesheet" href="styles/hero.css">
+        <link rel="stylesheet" href="styles/explore.css">
+        <link rel="stylesheet" href="styles/destinations.css">
+        <link rel="stylesheet" href="styles/footer.css">
+        <link rel="stylesheet" href="styles/animations.css">
+        <link rel="stylesheet" href="styles/responsive.css">
+    </head>
+    <body>
+
+        <header class="header">
+            <div class="container header__inner">
+                <img src="./logo.png" alt="Логотип" class="logo">
+
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+                <nav class="nav-wrapper">
+                    <ul class="nav">
+                        <li><a href="#" class="nav__link nav__link--active">Home</a></li>
+                        <li><a href="#" class="nav__link">Destinations</a></li>
+                        <li><a href="#" class="nav__link">About</a></li>
+                        <li><a href="#" class="nav__link">Partner</a></li>
+                    </ul>
+                </nav>
+
+                <div class="header__buttons">
+                    <a href="#" class="btn btn--outline">Login</a>
+                    <a href="#" class="btn btn--accent">Register</a>
+                </div>
+
+                <label for="menu-toggle" class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+            </div>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="container hero__inner">
+                    <div class="hero__text">
+                        <h1 class="hero__title">Explore and Travel</h1>
+
+                        <p class="hero__subtitle">Holiday finder</p>
+                
+                        <div class="hero__line"></div> 
+
+                        <form class="search-form">
+
+                        <div class="search-form__row">
+                            <select class="search-form__select">
+                                <option>Location</option>
+                            </select>
+                            <select class="search-form__select">
+                                <option>Activity</option>
+                            </select>
+                        </div>
+
+                        <div class="search-form__row">
+                            <select class="search-form__select">
+                                <option>Grade</option>
+                            </select>
+                            <select class="search-form__select">
+                                <option>Date</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn--accent search-form__btn">Explore</button>
+                        </form>
+                    </div>
+
+                    <div class="hero__image">
+                        <img src="./pict_2.png" alt="Ілюстрація мандрівника">
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="explore">
+                <div class="container explore__inner">
+
+                    <div class="explore__image">
+                    <img src="./photo2.png" alt="Ілюстрація мандрівника з повітряною кулею">
+                    </div>
+
+                    <div class="explore__text">
+                    <h2 class="explore__title">A new way to explore the world</h2>
+                    <p class="explore__desc">
+                        For decades travellers have reached for Lonely Planet books when looking
+                        to plan and execute their perfect trip, but now, they can also let Lonely
+                        Planet Experiences lead the way
+                    </p>
+                    <button type="button" class="btn btn--accent">Learn more</button>
+                    </div>
+
+                </div>
+            </section>
+
+            <section class="destinations">
+                <div class="container destinations__header">
+                    <h2 class="destinations__title">Featured destinations</h2>
+                    <a href="#" class="destinations__link">View all <span class="arrow">&rsaquo;</span></a>
+                </div>
+
+                <div class="container destinations__grid">
+
+                    <div class="dest-card">
+                    <img src="./photo1.png" alt="Raja Ampat, Indonesia" class="dest-card__img">
+                    <div class="dest-card__info">
+                        <p class="dest-card__name">Raja Ampat</p>
+                        <p class="dest-card__country">Indonesia</p>
+                    </div>
+                    </div>
+
+                    <div class="dest-card">
+                    <img src="./2.png" alt="Fanjingshan, China" class="dest-card__img">
+                    <div class="dest-card__info">
+                        <p class="dest-card__name">Fanjingshan</p>
+                        <p class="dest-card__country">China</p>
+                    </div>
+                    </div>
+
+                    <div class="dest-card">
+                    <img src="./vevy.png" alt="Vevey, Switzerland" class="dest-card__img">
+                    <div class="dest-card__info">
+                        <p class="dest-card__name">Vevey</p>
+                        <p class="dest-card__country">Switzerland</p>
+                    </div>
+                    </div>
+
+                    <div class="dest-card">
+                    <img src="./3.png" alt="Skadar, Montenegro" class="dest-card__img">
+                    <div class="dest-card__info">
+                        <p class="dest-card__name">Skadar</p>
+                        <p class="dest-card__country">Montenegro</p>
+                    </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <footer class="footer">
+                <div class="container footer__top">
+                    <img src="./logo.png" alt="Логотип">
+                    <p class="footer__copy">©2020 Thousand Sunny. All rights reserved</p>
+                </div>
+
+                <hr class="footer__line">
+
+                <div class="footer__socials">
+                    <a href="#"><img src="./tvitter.png" alt="Twitter"></a>
+                    <a href="#"><img src="./facebook.png" alt="Facebook"></a>
+                    <a href="#"><img src="./instagram.png" alt="Instagram"></a>
+                    <a href="#"><img src="./linkedin.png" alt="LinkedIn"></a>
+                    <a href="#"><img src="./youtube.png" alt="YouTube"></a>
+                </div>
+            </footer>
+        </main>
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
