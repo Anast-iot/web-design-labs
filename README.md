@@ -1,2 +1,3 @@
 # web-design-labs
-Web design laboratory assignments
+## Лабораторна робота №3
+### Копейка Анастасія, ІР-23
