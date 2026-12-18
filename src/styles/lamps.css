@@ -1,0 +1,32 @@
+.lamp-list { margin-bottom: 64px; }
+.lamp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+.lamp-list__more { display: flex; justify-content: center; margin-top: 36px; }
+
+.lamp-card {
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+.lamp-card__image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  color: var(--copper);
+  background: radial-gradient(circle at 50% 40%, #fbe7b0 0%, #f3ead6 70%);
+}
+.lamp-card__image .lamp-icon { width: 130px; }
+.lamp-icon__beam { stroke: var(--glow); }
+.lamp-card__body { padding: 16px 20px 20px; }
+.lamp-card__name { font-family: var(--font-head); font-size: 1.4rem; margin: 0 0 8px; }
+.lamp-card__row { margin: 0 0 4px; font-weight: 300; }
+.lamp-card__row b { font-weight: 600; }
+.lamp-card .primary-button { margin-top: 14px; }
+
+@media (max-width: 900px) { .lamp-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .lamp-grid { grid-template-columns: 1fr; } }
